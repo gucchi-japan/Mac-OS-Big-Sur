@@ -1,0 +1,28 @@
+{
+  "extraKnownMarketplaces": {
+    "yomiyasu": { "source": { "source": "github", "repo": "nanaism/yomiyasu" } },
+    "diagram-design": { "source": { "source": "github", "repo": "cathrynlavery/diagram-design" } },
+    "anthropic-agent-skills": { "source": { "source": "github", "repo": "anthropics/skills" } },
+    "answer-me-with-html": { "source": { "source": "github", "repo": "QingYunA/answer-me-with-html" } },
+    "hyperframes": { "source": { "source": "github", "repo": "heygen-com/hyperframes" } },
+    "indie-apple-stack": { "source": { "source": "github", "repo": "rshankras/claude-code-apple-skills" } },
+    "rea": { "source": { "source": "github", "repo": "morluto/rea" } },
+    "mattpocock": { "source": { "source": "github", "repo": "mattpocock/skills" } },
+    "superpowers-marketplace": { "source": { "source": "github", "repo": "obra/superpowers-marketplace" } },
+    "egm": { "source": { "source": "github", "repo": "google/elephant-goldfish-model" } },
+    "obsidian-skills": { "source": { "source": "github", "repo": "obsidianmd/obsidian-skills" } }
+  },
+  "enabledPlugins": {
+    "yomiyasu@yomiyasu": true,
+    "diagram-design@diagram-design": true,
+    "document-skills@anthropic-agent-skills": true,
+    "answer-me-with-html@answer-me-with-html": true,
+    "hyperframes@hyperframes": true,
+    "apple-skills@indie-apple-stack": true,
+    "rea@rea": true,
+    "mattpocock-skills@mattpocock": true,
+    "superpowers@superpowers-marketplace": true,
+    "egm@egm": true,
+    "obsidian@obsidian-skills": true
+  }
+}
